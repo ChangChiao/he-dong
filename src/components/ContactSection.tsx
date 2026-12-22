@@ -55,6 +55,14 @@ export default function ContactSection() {
                     height={176}
                     className="w-44"
                   />
+                  <a
+                    href="https://lin.ee/8jQiAOa"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lg font-semibold text-brown underline hover:text-gold"
+                  >
+                    加入 LINE 好友
+                  </a>
                 </div>
               </div>
             </div>
